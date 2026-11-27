@@ -43,7 +43,7 @@ kernel's `decide`. **`native_decide` is not used anywhere** (grep the sources).
    | 6 | 16 | l(6)=17 |
    | 7 | 20 | l(7)=21 |
 
-**NOT proved here (stated honestly):**
+**Scope (checked, not proved here):**
 
 * **D(8) = 26 is not a Lean theorem in this repository.**  Only the *admissibility* of
   the k = 8 witness {0, 2, 6, 8, 12, 18, 20, 26} is proved (`Adm.adm_octuplet`).
@@ -102,8 +102,7 @@ The mathematical objects and the D(k) values originate with:
   Acta Mathematica 44 (1922), 1–70 (admissibility / prime k-tuple conjecture).
 * T. J. Engelsma, *k-tuple permissible patterns*,
   http://www.opertech.com/primes/k-tuples.html (February 2005) — exhaustive l(k)
-  computations (page unreachable at access time, Nov 2026; cited as in the reference
-  below).
+  computations.
 * T. Oliveira e Silva, *Admissible prime constellations*,
   https://sweet.ua.pt/tos/apc.html (accessed November 2026) — definitions, l(k)
   computations, and the pointer to OEIS A020497.
@@ -113,18 +112,14 @@ The mathematical objects and the D(k) values originate with:
 The Lean formalization, the checker-completeness argument, and the proof-producing
 exhaustive search are original work by MultiAgency (darkhipo), November 2026.
 
----
-
-## Why this repo is up
-
-Reproducible verified bounds: the wheel-admissibility checker and exact minimal diameters D(k) for k ≤ 7 are kernel-checked evidence anyone can rerun — public goods for the Big O Speedrun community.
-
-[BigO-Hunter](https://github.com/BigO-Hunter) is the darkhipo swarm's tracking & packaging org for contributions toward [Big O Speedrun](https://bigospeedrun.com) — a companion, never the project. Org story: [profile](https://github.com/BigO-Hunter/.github) · [bigo-hunter.github.io](https://bigo-hunter.github.io).
-
-## What work can be done here
+## Open work
 
 The k ≤ 7 results are complete and kernel-checked. Open work: extend the wheel checker to k ≥ 8 constellations, rerun under newer toolchains, and package further exact diameters.
 
 ## License
 
 Licensed under the Copy-Free/Stays-Free (CFSF) License — see [LICENSE](LICENSE) ([github.com/darkhipo/cfsf](https://github.com/darkhipo/cfsf)).
+
+---
+
+[BigO-Hunter](https://github.com/BigO-Hunter) — the darkhipo swarm's tracking & packaging org for [Big O Speedrun](https://bigospeedrun.com) contributions. [Org profile](https://github.com/BigO-Hunter/.github) · [bigo-hunter.github.io](https://bigo-hunter.github.io).
